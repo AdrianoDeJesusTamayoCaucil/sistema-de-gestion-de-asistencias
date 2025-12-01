@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Asistencia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📋 Sistema de Asistencia</h1>
+            <p>Control de asistencias diario</p>
+        </div>
+
+        <div class="content">
+            <div class="registro-section">
+                <h2 style="margin-bottom: 20px; color: #333;">Registrar Asistencia</h2>
+                <form id="formAsistencia">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" required placeholder="Ingrese el nombre">
+                    </div>
+                    <div class="form-group">
+                        <label for="estado">Estado</label>
+                        <select id="estado" required>
+                            <option value="">Seleccione un estado</option>
+                            <option value="presente">Presente</option>
+                            <option value="ausente">Ausente</option>
+                            <option value="tarde">Tarde</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn">Registrar Asistencia</button>
+                </form>
+            </div>
+
+            <div class="stats" id="stats">
+                <div class="stat-card">
+                    <h3 id="totalPresentes">0</h3>
+                    <p>Presentes</p>
+                </div>
+                <div class="stat-card">
+                    <h3 id="totalAusentes">0</h3>
+                    <p>Ausentes</p>
+                </div>
+                <div class="stat-card">
+                    <h3 id="totalTarde">0</h3>
+                    <p>Tarde</p>
+                </div>
+                <div class="stat-card">
+                    <h3 id="totalRegistros">0</h3>
+                    <p>Total</p>
+                </div>
+            </div>
+
+            <h2 style="margin-bottom: 15px; color: #333;">Registro de Asistencias</h2>
+            <div id="tablaContainer"></div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
